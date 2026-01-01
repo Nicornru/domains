@@ -36,3 +36,4 @@ pegacloud.net
 hitcon-bpm1-prod1.pegacloud.net
 cummins.com
 paypal.com
+us-west-2.amazonaws.com
