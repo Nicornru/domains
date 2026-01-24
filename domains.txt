@@ -1,6 +1,4 @@
 cdn.discordapp.com
-bestchange.ru
-bestchange.com
 fastpic.org
 tvdevinfo.com
 auth.riotgames.com
@@ -37,3 +35,16 @@ hitcon-bpm1-prod1.pegacloud.net
 cummins.com
 paypal.com
 us-west-2.amazonaws.com
+s3.amazonaws.com
+whatsapp.net
+whatsapp.com
+wa.me
+wl.co
+whatsappbrand.com
+whatsapp.cc
+whatsapp-plus.info
+whatsapp-plus.me
+whatsapp-plus.net
+whatsapp.org
+whatsapp.tv
+whatsapp.info
