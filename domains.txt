@@ -73,7 +73,6 @@ ghosteshop.com
 api.github.com
 kaspi.kz
 sh.rustup.rs
-opencode.ai
 generativelanguage.googleapis.com
 hermesagent.com
 nousresearch.com
