@@ -76,3 +76,5 @@ sh.rustup.rs
 generativelanguage.googleapis.com
 hermesagent.com
 nousresearch.com
+openvinotoolkit.org
+storage.openvinotoolkit.org
